@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <!-- Expense Name Label -->
+    <!-- This view is positioned at the top of the parent -->
+    <TextView
+        android:id="@+id/tvExpenseNameLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Expense Name"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- Expense Name Input -->
+    <!-- This view is positioned directly below the tvExpenseNameLabel -->
+    <EditText
+        android:id="@+id/etExpenseName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvExpenseNameLabel"
+        android:hint="Enter name of the expense"
+        android:inputType="text"
+        android:layout_marginTop="8dp" />
+
+    <!-- Expense Cost Label -->
+    <!-- This view is positioned directly below the etExpenseName EditText -->
+    <TextView
+        android:id="@+id/tvExpenseCostLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etExpenseName"
+        android:text="Expense Cost"
+        android:layout_marginTop="24dp" />
+
+    <!-- Expense Cost Input -->
+    <!-- This view is positioned directly below the tvExpenseCostLabel -->
+    <EditText
+        android:id="@+id/etExpenseCost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvExpenseCostLabel"
+        android:hint="Enter the cost"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="8dp" />
+
+    <!-- Update Button -->
+    <!-- This view is positioned directly below the etExpenseCost EditText -->
+    <Button
+        android:id="@+id/btnUpdate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/etExpenseCost"
+        android:text="Update"
+        android:textSize="16sp"
+        android:layout_marginTop="32dp" />
+
+</RelativeLayout>
